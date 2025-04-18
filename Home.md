@@ -36,3 +36,6 @@ For mods with large numbers of machines, hand-writing upgrade data may be tediou
 `mus_generate myModId field basic (O)myModId_basicUpgrade advanced (O)myModId_advancedUpgrade`
 
 Please note that this command is considered a helper tool and not a core mod feature, and support for this feature will only cover game-breaking bugs.
+
+## C# API
+The C# API can be accessed through SMAPI via [this interface](https://github.com/tlitookilakin/MachineUpgradeSystem/blob/master/IMachineUpgradeAPI.cs) in the usual way. It includes xml docs explaining what the methods do and how to use them.
