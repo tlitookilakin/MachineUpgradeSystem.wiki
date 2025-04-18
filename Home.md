@@ -1,11 +1,7 @@
 ## Upgrade Data
 The data asset for upgrade data can be found at `Mods/tlitookilakin.mus/Upgrades`.
 
-The data consists of a string -> (string -> model) lookup. 
-
-The outer key is the qualified item id of the upgrade item that is consumed. 
-
-The inner key is the qualified item id of the item to be upgraded.
+The data consists of a string -> (string -> model) lookup. The outer key is the qualified item id of the upgrade item that is consumed. The inner key is the qualified item id of the item to be upgraded.
 
 The model has the following fields:
 |Name|Type|Description|
