@@ -23,3 +23,16 @@ An example edit using Content Patcher, which allows converting a carved pumpkin 
   }
 }
 ```
+
+## Autogeneration
+For mods with large numbers of machines, hand-writing upgrade data may be tedious and rote. To help with this, MUS offers a command to generate much of the required json for you, and copy it to the clipboard. It may not always be able to correctly detect upgrade trees, so it is recommended to review it for potential errors after use. It only works with big craftables currently, and requires ids to be prefixed with a mod id and upgrade tier name.
+
+`mus_generate <modid> <type> ([tier_prefix] [tier_item])+`
+
+`modid` is the unique id of your mod. `type` can be `raw` (plain json), `entry` (CP patch), or `field` (CP patch using TargetFields). `field` is recommended when using the default upgrades provided by MUS, to avoid overwriting edits from other mods.
+
+`tier_prefix` and `tier_item` are optional. If omitted, it will use the upgrade tiers provided by MUS. (Steel, Gold, Diamond, Iridium, Radioactive, and Prismatic). If you would like to provide your own tiers, or have a different prefix scheme, you can provide prefixes and item ids in pairs, from lowest to highest tier in a chain. For example,
+
+`mus_generate myModId field basic (O)myModId_basicUpgrade advanced (O)myModId_advancedUpgrade`
+
+Please note that this command is considered a helper tool and not a core mod feature, and support for this feature will only cover game-breaking bugs.
